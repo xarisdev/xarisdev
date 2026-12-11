@@ -4,8 +4,6 @@
 
 **Backend Developer (Python)**
 
-<sub><i>Currently looking for my first professional opportunity</i></sub>
-
 </div>
 
 ---
@@ -33,8 +31,6 @@ I've been learning **Python for 4 years**, gradually moving into backend develop
 
 **Backend · Python · SaaS · Telegram Bots · REST APIs**
 
-<sub>📍 Open to work · Feel free to reach out</sub>
-
-<sub>[Telegram](https://t.me/xarisdev) · [LinkedIn](https://www.linkedin.com/in/nikita-xrrdv/)</sub>
+<sub>[Telegram](https://t.me/xarisdev))</sub>
 
 </div>
