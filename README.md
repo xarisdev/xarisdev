@@ -31,6 +31,6 @@ I've been learning **Python for 4 years**, gradually moving into backend develop
 
 **Backend · Python · SaaS · Telegram Bots · REST APIs**
 
-<sub>[Telegram](https://t.me/xarisdev))</sub>
+<sub>[Telegram](https://t.me/xarisdev)</sub>
 
 </div>
